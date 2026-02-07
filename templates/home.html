@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Medical Record System</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+            background-color: #d2d4aa; 
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
+
+        .main-content { 
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;    
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #a588b9; 
+            font-size: 50px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 30px;
+            color: #3438ae;
+            margin-bottom: 40px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 14px 30px;
+            background-color: #a588b9; 
+            color: rgba(255, 255, 255, 0.76);
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+          
+        }
+
+        .buttons a:hover {
+            background-color: #7B68EE;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #4B0082;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-content">
+        <h1>Patient Medical Record System 🩺</h1>
+        <p>Manage and monitor patient visits seamlessly.</p>
+
+        <div class="buttons">
+            <a href="/admin/">Go to Admin Panel</a>
+            <a href="/check-records/">Check Records</a>
+        </div>
+    </div>
+
+    <footer>© 2026 Patient Medical Record System</footer>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Records</title>
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color:#d2d4aa; 
+            margin: 0;
+            padding: 10px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            text-align: center;
+            color: #a588b9;
+            margin-bottom: 2px;
+
+        }
+
+        table {
+            width: 100%;
+            margin: auto;
+            background: white;
+            border-collapse: collapse;  
+           
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px ;
+            text-align: center;
+            color: white;
+            background-color: #9370DB;
+        }
+
+        .btn {
+            display: block;
+            margin: 25px auto;
+            padding: 10px;
+            text-align: center;
+            background-color: #9370DB;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            margin-top: auto;
+            text-align: center;
+            padding: 20px;
+            color: #4B0082;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Patient Records</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Disease</th>
+            <th>Doctor</th>
+            <th>Checked Date</th>
+            <th>Follow Up</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for patient in patients %}
+        <tr>
+            <td>{{ patient.name }}</td>
+            <td>{{ patient.age }}</td>
+            <td>{{ patient.gender }}</td>
+            <td>{{ patient.disease }}</td>
+            <td>{{ patient.doctor }}</td>
+            <td>{{ patient.checked_date }}</td>
+            <td>{{ patient.follow_up_date|default:"-" }}</td>
+        </tr>
+
+        {% empty %}
+        <tr>
+            <td colspan="7">No records available</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<a href="/" class="btn">Back to Home</a>
+
+<footer>© 2026 Patient Medical Record System</footer>
+
+</body>
+</html>
